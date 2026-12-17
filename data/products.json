@@ -1,0 +1,32 @@
+[
+  {
+    "id": "hoodie-black",
+    "name": "Classic Black Hoodie",
+    "price": 18500,
+    "description": "Soft cotton blend hoodie. Perfect everyday wear.",
+    "images": ["/images/hoodie1.jpg", "/images/hoodie2.jpg"],
+    "category": "Hoodies",
+    "stock": 12,
+    "sizes": ["S", "M", "L", "XL"]
+  },
+  {
+    "id": "tee-white",
+    "name": "Plain White Tee",
+    "price": 8500,
+    "description": "Clean white cotton t-shirt. Essential piece.",
+    "images": ["/images/tee1.jpg"],
+    "category": "T-Shirts",
+    "stock": 30,
+    "sizes": ["S", "M", "L", "XL", "XXL"]
+  },
+  {
+    "id": "jeans-blue",
+    "name": "Slim Blue Jeans",
+    "price": 25000,
+    "description": "Comfortable slim-fit denim jeans.",
+    "images": ["/images/jeans1.jpg", "/images/jeans2.jpg"],
+    "category": "Jeans",
+    "stock": 8,
+    "sizes": ["30", "32", "34", "36"]
+  }
+]

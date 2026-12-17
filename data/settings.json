@@ -1,0 +1,6 @@
+{
+  "name": "VNESS",
+  "notice": "Free delivery on orders above ₦200,000. Payment on delivery available on selected items.",
+  "deliveryFee": 3500,
+  "freeDeliveryFrom": 200000
+}
